@@ -18,3 +18,5 @@ Thumbs.db
 # Node / Cloudflare temp
 web/.wrangler/
 web/node_modules/
+
+.wrangler/
