@@ -6,7 +6,7 @@
 **Autor:** Inga Champi Franz Joe (`20231302G`)
 
 - **Demo Web en vivo (Cloudflare Workers):** https://sw608-ambito2-llm-mco-bdd.franz1005zzz.workers.dev
-- **Repositorio Público (Issues + PRs + CI):** https://github.com/francito69/sw608-ambito2-llm-mco-bdd
+- **Repositorio Público (Issues + PRs + CI):** https://github.com/franzinga/sw608-ambito2-llm-mco-bdd
 - **Notebook Google Colab (`HU-08`):** [`colab/SW608_HU08_Asistente_LLM_MCO.ipynb`](colab/SW608_HU08_Asistente_LLM_MCO.ipynb)
 
 ---
@@ -33,7 +33,7 @@ Los LLM pueden equivocarse en aritmética. Por ello, este proyecto implementa un
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/francito69/sw608-ambito2-llm-mco-bdd.git
+git clone https://github.com/franzinga/sw608-ambito2-llm-mco-bdd.git
 cd sw608-ambito2-llm-mco-bdd
 ```
 
